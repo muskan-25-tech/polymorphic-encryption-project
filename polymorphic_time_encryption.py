@@ -81,8 +81,9 @@ if __name__ == "__main__":
 
     print("\n Valid for 2 minutes only")
 
-    time.sleep(5)   # demo delay
+    time.sleep(130)   # demo delay
 
     result = decrypt_data(encrypted_bundle, shared_secret)
     print("\n Decryption Result:", result)
+
 
